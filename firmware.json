@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "versionCode": 1,
+  "url": "https://github.com/Stonefpv/InfiniteTrackingAAT/releases/download/V1.0/3.2inch_ESP32_LVGL_V1.0.bin",
+  "size": 1011650,
+  "checksum": "",
+  "changelog": "初始版本：LVGL UI、BLE 连接、自动追踪、OTA 支持",
+  "minAndroidVersion": "1.0.0"
+}
